@@ -1,0 +1,7 @@
+{
+  "name": "EcoEcho Forest Command Center",
+  "description": "A futuristic 2026-style digital twin interface for rainforest monitoring, featuring autonomous Gemini Ranger logs, a glassmorphic 3D forest map, and bioluminescent audio visualizations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
